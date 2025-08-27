@@ -1,0 +1,151 @@
+.cards-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin: 20px;
+}
+.container {
+  display: flex;
+  flex: 1 1 300px;
+  flex-direction: column;
+  justify-content: center;
+  background: #fff; 
+  border-radius: 18px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  max-width: 400px;
+  margin: 20px;
+  overflow: hidden; 
+  border: 1px solid rgba(0,0,0,0.1);
+  gap: 8px;
+}
+
+.recipe-header {
+  background: linear-gradient(135deg, #ff8a80 0%, #ff5722 100%);
+  color: white;
+  padding: 1.5rem;
+  text-align: center;
+  border-top-left-radius: 18px;
+  border-top-right-radius: 18px;
+}
+
+.recipe-header h2 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.recipe-header p {
+  margin: 0;
+  font-size: 0.95rem;
+  opacity: 0.9;
+}
+
+.recipe-details {
+  background-color: #d0cdcd42;
+  padding: 1rem;
+  text-align: left;
+}
+
+.recipe-details p {
+  color: #2d3748;
+  margin: 0.6rem 0;
+  font-size: 1rem;
+}
+
+.recipe-footer {
+  text-align: center;
+  padding: 0.8rem;
+}
+
+.recipe-footer small {
+  color: #4a5568;
+  font-style: italic;
+}
+
+.chai-card:hover {
+  transform: scale(1.08) translateY(-8px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25);
+}
+
+.paneer-card:hover {
+  transform: scale(1.08) translateY(-8px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25);
+}
+
+.cake-card:hover {
+  transform: scale(1.08) translateY(-8px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25);
+}
+
+.maggie-card:hover {
+  transform: scale(1.08) translateY(-8px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25);
+}
+
+.modak-card:hover {
+  transform: scale(1.08) translateY(-8px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25);
+}
+
+.puranpoli-card:hover {
+  transform: scale(1.08) translateY(-8px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25);
+}
+
+.vada-pav-card:hover {
+  transform: scale(1.08) translateY(-8px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25);
+}
+
+.paneer-card:hover,
+.aloo-card:hover,
+.dal-card:hover,
+.bhindi-card:hover,
+.palak-card:hover,
+.pulao-card:hover,
+.pavbhaji-card:hover,
+.misalpav-card:hover,
+.idli-card:hover,
+.pasta-card:hover,
+.gulab-card:hover,
+.sandwich-card:hover {
+  transform: scale(1.08) translateY(-8px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25);
+}
+
+/* Main Heading */
+.main-heading {
+  text-align: center;
+  font-size: 3rem;
+  margin: 40px 0 30px 0;
+  font-weight: 900;
+  background: linear-gradient(90deg, #ff6f61, #ff3d00);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: black; /* fallback color so shadow works */
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.25),
+               4px 4px 6px rgba(0, 0, 0, 0.15);
+  font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  letter-spacing: 1px;
+}
+
+.image-container {
+  width: 100%;
+  height: 180px;          /* adjust image height */
+  overflow: hidden;
+  margin: 0 auto;         /* center inside card */
+  border-radius: 12px;    /* rounded edges for image */
+}
+
+.recipe-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;      /* crop to fit nicely */
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.recipe-image:hover {
+  transform: scale(1.05);
+}
